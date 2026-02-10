@@ -1,16 +1,18 @@
-## Hi there 👋
+<h1 align="center">👋 Hey, I'm Schneider </h1>
 
-<!--
-**schneidersdev/schneidersdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  💻 Programming student | 🌍 Passionate about technology
+</p><br><br>
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Programming Languages
+[![My Skills](https://skillicons.dev/icons?i=java,python,javascript,c,php)](https://skillicons.dev)<br><br>
+
+## 🛠️ Tools and Technologies
+[![My Skills](https://skillicons.dev/icons?i=vscode,eclipse,mysql,git,github)](https://skillicons.dev)<br><br>
+
+## 📫 Contact
+[![Gmail Badge](https://img.shields.io/badge/-schneidersdev@gmail.com-006bed?style=flat-square&logo=Gmail&logoColor=white&link=mailto:{schneidersdev@gmail.com})](mailto:{schneidersdev@gmail.com})
+
+Feel free to contact me to discuss collaborations, interesting projects, or any other programming-related topic. I look forward to hearing from you! 😊 
+<br><br>
